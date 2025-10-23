@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You, Sister 💝</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="thank-page">
+  <div class="container">
+    <h1>💖 Thank You for Being My Sister 💖</h1>
+    <p>You make my world brighter every day. I’m so lucky to have you in my life.</p>
+    <p>Happy Bhai Dooj once again! 🌙</p>
+    <div class="confetti"></div>
+  </div>
+
+  <script>
+    // simple confetti animation
+    for(let i=0;i<100;i++){
+      const c = document.createElement('div');
+      c.className = 'confetti-piece';
+      c.style.left = Math.random()*100 + 'vw';
+      c.style.animationDelay = Math.random()*3 + 's';
+      document.body.appendChild(c);
+    }
+  </script>
+</body>
+</html>
